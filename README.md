@@ -1,5 +1,7 @@
 # Clean Pump.fun 6H Paper Trading Benchmark (Dec 24)
 
+[![make.fun competition](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280.svg)](https://make.fun/c/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
+
 Entry for https://make.fun/c/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280
 
 A deterministic paper-trading bot for the `pumpfun-replay` harness
